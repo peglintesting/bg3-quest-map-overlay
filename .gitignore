@@ -1,0 +1,10 @@
+# Generated marker assets (run tools/generate_markers.ps1)
+Mods/QuestMapOverlay/Story/
+Mods/QuestMapOverlay/Public/
+
+# Pack staging
+build/
+
+# OS
+.DS_Store
+Thumbs.db

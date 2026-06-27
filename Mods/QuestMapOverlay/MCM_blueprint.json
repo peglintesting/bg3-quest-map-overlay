@@ -1,0 +1,88 @@
+{
+  "SchemaVersion": 1,
+  "ModName": "Quest Map Overlay",
+  "Optional": true,
+  "Tabs": [
+    {
+      "TabId": "general",
+      "TabName": "General",
+      "Sections": [
+        {
+          "SectionId": "overlay",
+          "SectionName": "Map Overlay",
+          "Settings": [
+            {
+              "Id": "overlay_enabled",
+              "Name": "Enable Map Labels",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Master toggle for all map markers and the checklist overlay."
+            },
+            {
+              "Id": "category_quest",
+              "Name": "Show Quest Objectives",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Display main and side quest objective pins."
+            },
+            {
+              "Id": "category_npc",
+              "Name": "Show Dialogue NPCs",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Display NPCs with important story dialogue."
+            },
+            {
+              "Id": "category_story",
+              "Name": "Show Story Events",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Display one-off story locations and events."
+            },
+            {
+              "Id": "category_optional",
+              "Name": "Show Optional Content",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Display optional loot, secrets, and easy-to-miss content."
+            },
+            {
+              "Id": "hide_completed",
+              "Name": "Hide Completed Quest Pins",
+              "Type": "checkbox",
+              "Default": false,
+              "Description": "Remove quest pins when the linked quest is closed."
+            },
+            {
+              "Id": "clear_fog_of_war",
+              "Name": "Clear Map Fog of War",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Remove the black shroud on the journal map so unexplored areas stay visible. Indoor room fog behind doors may still apply."
+            },
+            {
+              "Id": "checklist_hotkey",
+              "Name": "Checklist Overlay Hotkey",
+              "Type": "keybinding_v2",
+              "Default": {
+                "Keyboard": {
+                  "Key": "F9",
+                  "ModifierKeys": []
+                },
+                "Enabled": true
+              },
+              "Description": "Toggle the searchable pin checklist overlay."
+            },
+            {
+              "Id": "debug_logging",
+              "Name": "Debug Logging",
+              "Type": "checkbox",
+              "Default": false,
+              "Description": "Print overlay events to the Script Extender console."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

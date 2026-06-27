@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>PackMod</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="LSLib">
+      <HintPath>..\..\..\Desktop\BG3ModManager_Latest\_Lib\LSLib.dll</HintPath>
+    </Reference>
+    <Reference Include="LSLibNative">
+      <HintPath>..\..\..\Desktop\BG3ModManager_Latest\_Lib\LSLibNative.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
